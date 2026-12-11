@@ -6,15 +6,34 @@ When submitting an App to MoveApps, the runtime environment (R or Python) needs 
 
 The following IO types are currently available in MoveApps
 
-#### IO types for R
+## IO types for R
 - [move2::move2_loc](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/move2_move2_loc/README.md ':ignore')
 - [move2::move2_nonloc](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/move2_move2_nonloc/README.md ':ignore')
-- [ctmm::telemetry.list](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_telemetry_list/README.md ':ignore')
-- [ctmm model with data](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_model_with_data/README.md ':ignore')
-- [ctmm ud with data](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_ud_with_data/README.md ':ignore')
-- [move::moveStack](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/move_move_stack/README.md ':ignore'). We encourage to rather use the `move2::move2_loc` IO type, as the R library `move` is going to be deprecated at some point.
+- [ctmm-telemetry-list](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_telemetry_list/README.md ':ignore')
+- [ctmm-model](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_model_with_data/README.md ':ignore')
+- [ctmm-range-dist](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_range_dist/README.md ':ignore')
+- [ctmm-occ-dist](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_occ_dist/README.md ':ignore')
 
-#### IO types for Python
+### Deprecations
+
+The following IO types exist for backwards compatibility but are discouraged from use:
+
+- [ctmm-ud-with-data](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/ctmm_ud_with_data/README.md ':ignore') has been split into `ctmm-range-dist` and `ctmm-occ-dist` to better distinguish different types of utilization distributions. Please use those instead.
+- [move::moveStack](https://github.com/movestore/cargo-agent-r/blob/main/src/analyzer/move_move_stack/README.md ':ignore'). The move library has been superseded by the move2 library and will eventually be retired. New Apps should be based on the `move2::move2_loc` IO type.
+
+### Relabeled IO types
+
+Some IO types have been relabeled over time. You may still see references to the former labels in existing Apps:
+
+| Current label | Former label |
+|---|---|
+| `ctmm-telemetry-list` | `ctmm::telemetry.list` |
+| `ctmm-model` | `ctmm model with data` |
+| `ctmm-ud-with-data` | `ctmm ud with data` |
+
+These changes do not affect the behavior of Apps that use these IO types.
+
+## IO types for Python
 - [MovingPandas.TrajectoryCollection](https://github.com/movestore/cargo-agent-python/blob/main/src/analyzer/moving_pandas_trajectory_collection/README.md ':ignore')
 
 ## Requesting a new IO type
