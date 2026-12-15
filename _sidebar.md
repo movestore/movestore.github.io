@@ -38,6 +38,7 @@
         - [Date selection](/appspec/current/settings/timestamp.md)
         - [Radiobuttons](/appspec/current/settings/radiobuttons.md)
         - [Checkboxes](/appspec/current/settings/checkbox.md)
+        - [Multi selection](/appspec/current/settings/multi_selection.md)
         - [Dropdown](/appspec/current/settings/dropdown.md)
         - [Passwords](appspec/current/settings/secret.md)
         - [User file](/appspec/current/settings/user_file.md)
