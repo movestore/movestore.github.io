@@ -88,6 +88,8 @@
 
 <a id="stored-settings"></a>**Stored Settings**: Click `Store settings` inside an R-Shiny [App UI](#app-ui) to remember your current parameter choices across future Workflow runs. The stored values appear as an item named "Stored Settings" in the App's outputs.
 
+<a id="suspended-app"></a>**Suspended App**: An App that is temporarily taken out of circulation because it does not work at the moment. It cannot be added to Workflows until it is fixed, but stays in Workflows that already contain it. Unlike [deprecation](#deprecated-app), a [suspension](app_suspension.md) ends again.
+
 <a id="t-mp"></a>
 
 <a id="translator"></a>**Translator**: A category of helper App that converts data from one [IO type](#io-type) to another, so that Apps with otherwise mismatched input and output types can still be combined in the same Workflow. Not all IO types can be translated into one another. The addition of translator Apps when available happens automatically. The user does not have to do anything. Workflows build before the automatic addition of translators was available sill work. If the translator App is removed, it will be substituted by the automatic adition of the translator App icon.

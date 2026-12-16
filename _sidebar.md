@@ -56,6 +56,7 @@
         - [Settings: Local file](/appspec/current/settings/local_file.md)
     - [App Documentation](README_file_description.md) 
     - [App Deprecation](app_deprecation.md)
+    - [App Suspension](app_suspension.md)
     - [Auxiliary Files](auxiliary.md)
     - [MoveApps OSM mirror](OSMmirror.md)
 
