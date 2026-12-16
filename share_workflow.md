@@ -48,7 +48,7 @@ All available public Workflows are listed under "Public Workflows" in the Workfl
 
 <kbd>![](files/PWF_overview_25.png ':size=1000x')</kbd>
 
-!\> Note that public Workflows that contain at least one [deprecated App](app_deprecation.md) are marked as "deprecated", but can still be added to your Dashboard and used (for ensuring reproducibility).
+!\> Note that public Workflows that contain at least one [deprecated App](app_deprecation.md) are marked as "deprecated", but can still be added to your Dashboard and used (for ensuring reproducibility). Workflows that contain a [suspended App](app_suspension.md) are marked as "suspended" and can be added as well, but cannot be newly shared publicly until the suspension has ended.
 
 
 ## Configuration of data source Apps in added Workflows

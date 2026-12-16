@@ -34,7 +34,7 @@ By clicking on the App name you are directed to the App Details that also contai
 <kbd>![](files/Workflow_addApp_tiles.png ':size=900x')</kbd>
 <kbd>![](files/Workflow_addApp_list.png ':size=900x')</kbd>
 
-!\> Note that [depredated Apps](app_deprecation.md) do not appear in this list by default. Deprecated Apps **cannot** be added to new Workflows any more, because the App developer has stopped maintenance.
+!\> Note that [depredated Apps](app_deprecation.md) do not appear in this list by default. Deprecated Apps **cannot** be added to new Workflows any more, because the App developer has stopped maintenance. [Suspended Apps](app_suspension.md) are listed, but cannot be added until they are fixed.
 
 ## Run the Workflow
 
